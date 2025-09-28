@@ -1,0 +1,245 @@
+/* 🔹 Full admin container */
+.admin-container {
+  display: flex;
+  height: 100vh;
+  background: #f8fafc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🔹 Sidebar */
+.sidebar {
+  width: 70px;
+  background: linear-gradient(180deg, #2c3e50, #34495e);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  transition: width 0.3s ease-in-out;
+  overflow: hidden;
+  color: #ecf0f1;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar:hover {
+  width: 220px;
+}
+
+/* 🔹 Sidebar Logo / Brand */
+.sidebar-top {
+  padding: 1.2rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-align: center;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* 🔹 Menu Items */
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  color: #dcdcdc;
+  transition: all 0.2s ease-in-out;
+  border-radius: 6px;
+  margin: 0.4rem 0.6rem;
+}
+
+.sidebar-menu li:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transform: translateX(5px);
+}
+
+.emoji {
+  font-size: 1.4rem;
+  margin-right: 1rem;
+}
+
+/* 🔹 Main Content */
+.main-content {
+  flex-grow: 1;
+  padding: 2rem;
+  background: #ffffff;
+  overflow-y: auto;
+}
+
+/* 🔹 Dashboard Heading */
+.admin-dashboard {
+  padding: 2rem;
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* 🔹 Buttons */
+.admin-links button {
+  margin: 1rem;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, #1877F2, #4a90e2);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.admin-links button:hover {
+  background: linear-gradient(135deg, #145dc6, #357abd);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 🔹 Main Heading */
+.mainHeading {
+  margin-top: 6rem;
+  display: flex;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 800;
+  font-size: 3.5rem;
+  background: linear-gradient(to right, #1877F2, #00c6ff);
+  
+  -webkit-text-fill-color: transparent;
+}
+
+/* 🔹 Brand Text */
+.brand {
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: bold;
+  color: #1877F2;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+/* 🔹 Full admin container */
+.admin-container {
+  display: flex;
+  height: 100vh;
+  background: #f5f0ff; /* Soft Lilac background */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🔹 Sidebar */
+.sidebar {
+  width: 70px;
+  background: linear-gradient(180deg, #19101f, #7b2ff7); /* deep to medium purple */
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  transition: width 0.3s ease-in-out;
+  overflow: hidden;
+  color: #f5f0ff;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar:hover {
+  width: 220px;
+}
+
+/* 🔹 Sidebar Logo / Brand */
+.sidebar-top {
+  padding: 1.2rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-align: center;
+  color: #f5f0ff;
+  letter-spacing: 1px;
+}
+
+/* 🔹 Menu Items */
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  color: #dcdcdc;
+  transition: all 0.2s ease-in-out;
+  border-radius: 6px;
+  margin: 0.4rem 0.6rem;
+}
+
+.sidebar-menu li:hover {
+  background: rgba(188, 151, 151, 0.1);
+  color: #fff;
+  transform: translateX(5px);
+}
+
+.emoji {
+  font-size: 1.4rem;
+  margin-right: 1rem;
+}
+
+/* 🔹 Main Content */
+.main-content {
+  flex-grow: 1;
+  padding: 2rem;
+  background: #ffffff;
+  overflow-y: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(123, 47, 247, 0.1);
+}
+
+/* 🔹 Dashboard Heading */
+.admin-dashboard {
+  padding: 2rem;
+  text-align: center;
+  color: #392946;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* 🔹 Buttons */
+.admin-links button {
+  margin: 1rem;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, #3e2763, #c77dff); /* purple gradient */
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.admin-links button:hover {
+  background: linear-gradient(135deg, #0b070d, #e0b3ff);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 🔹 Main Heading */
+.mainHeading {
+  margin-top: 6rem;
+  display: flex;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 800;
+  font-size: 3.5rem;
+  background: linear-gradient(to right, #361d47, #7b2ff7); /* purple gradient */
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 🔹 Brand Text */
+.brand {
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: bold;
+  color: #7b2ff7;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}

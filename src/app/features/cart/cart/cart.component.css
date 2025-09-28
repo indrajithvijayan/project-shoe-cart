@@ -1,0 +1,64 @@
+/* ---------- Cart Container ---------- */
+.cart-container {
+  padding: 40px;
+  background: #f5f0ff; /* soft purple background */
+  color: #754c93; /* deep purple text */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* ---------- Cart Item ---------- */
+.cart-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #d1b3ff; /* light purple separator */
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+.cart-item:hover {
+  background: #e0ccff; /* subtle purple highlight on hover */
+  border-radius: 10px;
+}
+
+/* Cart Item Image */
+.cart-item img {
+  width: 100px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(123, 47, 247, 0.15); /* purple shadow */
+  transition: transform 0.3s ease;
+}
+
+.cart-item img:hover {
+  transform: scale(1.05); /* subtle zoom */
+}
+
+/* Cart Summary */
+.cart-summary {
+  text-align: right;
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #800080; /* professional purple */
+}
+
+/* Buttons */
+button {
+  background: linear-gradient(135deg, #362256, #c77dff); /* purple gradient */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(123, 47, 247, 0.2);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #9d4edd, #e0b3ff); /* lighter purple on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(123, 47, 247, 0.3);
+}

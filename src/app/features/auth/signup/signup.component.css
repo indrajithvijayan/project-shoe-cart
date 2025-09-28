@@ -1,0 +1,107 @@
+/* ---------- Heading ---------- */
+.heading {
+  background: linear-gradient(135deg, #4b0082, #7b2ff7); /* deep to medium purple */
+  color: #f5f0ff; /* light purple text */
+  font-size: 28px;
+  font-weight: 700;
+  padding: 20px 0;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(123,47,247,0.3);
+}
+
+/* ---------- Container ---------- */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 60px);
+  background: #f5f0ff; /* soft lilac background for consistency */
+  overflow: hidden;
+  padding: 20px;
+}
+
+/* ---------- Form ---------- */
+form {
+  background-color: #ffffff; /* clean white form */
+  padding: 35px 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 6px 20px rgba(123,47,247,0.15); /* subtle purple shadow */
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+form:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(123,47,247,0.2);
+}
+
+/* ---------- Heading inside Form ---------- */
+h2 {
+  color: #4b0082; /* deep purple */
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+/* ---------- Inputs ---------- */
+input {
+  padding: 14px;
+  margin-bottom: 16px;
+  border: 1px solid #d1b3ff; /* light purple border */
+  border-radius: 10px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background-color: #f5f0ff; /* subtle lilac input background */
+  color: #4b0082;
+}
+
+input:focus {
+  border-color: #7b2ff7;
+  box-shadow: 0 0 8px rgba(123,47,247,0.3);
+  outline: none;
+}
+
+/* ---------- Button ---------- */
+button {
+  background: linear-gradient(135deg, #7b2ff7, #c77dff); /* purple gradient */
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #9d4edd, #e0b3ff);
+  transform: translateY(-2px);
+}
+
+/* ---------- Signup Link ---------- */
+.signup-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #4b0082;
+}
+
+.signup-link a {
+  color: #7b2ff7;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.signup-link a:hover {
+  color: #c77dff;
+  text-decoration: underline;
+}

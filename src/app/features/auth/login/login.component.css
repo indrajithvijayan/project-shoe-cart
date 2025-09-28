@@ -1,0 +1,119 @@
+/* 🔹 Heading Bar */
+.heading {
+  background: linear-gradient(135deg, #1d152b, #c77dff); /* purple gradient */
+  color: #fff;
+  font-size: 28px;
+  font-weight: 700;
+  padding: 20px 0;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 🔹 Centered Login Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: linear-gradient(to right, #f5f0ff, #e0ccff); /* soft purple gradient background */
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🔹 Login Card */
+form {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(128, 0, 128, 0.15); /* subtle purple shadow */
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* 🔹 Form Title */
+h2 {
+  color: #4b0082; /* deep purple */
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+/* 🔹 Input Fields */
+input {
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #d1b3ff; /* light purple border */
+  border-radius: 10px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #7b2ff7; /* deep purple focus */
+  box-shadow: 0 0 6px rgba(123, 47, 247, 0.3);
+  outline: none;
+}
+
+/* 🔹 Button */
+button {
+  background: linear-gradient(135deg, #4c2b82, #c77dff); /* purple gradient */
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 5px 12px rgba(123, 47, 247, 0.2);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #9d4edd, #e0b3ff); /* lighter hover purple */
+  transform: translateY(-2px);
+  box-shadow: 0 7px 16px rgba(123, 47, 247, 0.3);
+}
+
+/* 🔹 Signup Link */
+.signup-link {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.signup-link a {
+  color: #7b2ff7; /* purple link */
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+/* 🔹 Error Message */
+.error-message {
+  color: #e74c3c; /* keep red for errors */
+  font-weight: bold;
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* 🔹 Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

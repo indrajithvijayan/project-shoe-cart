@@ -1,0 +1,119 @@
+/* ---------- Footer Base ---------- */
+.footer {
+  background: linear-gradient(to right, #000000, #7b2ff7); /* deep to medium purple gradient */
+  color: #f5f0ff; /* soft purple text */
+  padding: 30px 20px; /* reduced padding for smaller look */
+  font-family: 'Poppins', sans-serif;
+  margin-top: 2rem;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  box-shadow: 0 -3px 10px rgba(123, 47, 247, 0.15);
+}
+
+/* Footer Top Section */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  padding-bottom: 15px;
+}
+
+/* Divider Line */
+hr {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin: 15px 0;
+}
+
+/* Footer Links Section */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 15px;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 180px; /* smaller column width */
+}
+
+.footer-column h2 {
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  font-size: 16px;
+  color: #f5f0ff;
+  position: relative;
+}
+
+.footer-column h2::after {
+  content: '';
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: #c77dff; /* light purple underline */
+  margin-top: 4px;
+  border-radius: 2px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  color: #f5f0ff;
+}
+
+.footer-column ul li:hover {
+  color: #c77dff;
+}
+
+/* Newsletter / Input Section */
+.footer-column input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  background-color: #fff0ff; /* subtle purple input */
+  color: #4b0082;
+}
+
+.footer-column button {
+  background: linear-gradient(135deg, #7b2ff7, #c77dff);
+  color: white;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.footer-column button:hover {
+  background: linear-gradient(135deg, #9d4edd, #e0b3ff);
+}
+
+/* Bottom Center Text */
+.hey {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 15px;
+  color: rgba(245, 240, 255, 0.6);
+}

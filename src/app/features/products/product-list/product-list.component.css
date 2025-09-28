@@ -1,0 +1,92 @@
+/* ---------- Product List Grid ---------- */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 40px;
+  background-color: #f5f0ff; /* soft purple background */
+}
+
+/* Product Card Wrapper */
+app-product-card {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(128,0,128,0.05); /* subtle purple shadow */
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+app-product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(128,0,128,0.15);
+}
+
+/* Product Title inside card */
+app-product-card h3 {
+  color: #4b0082; /* deep purple */
+  margin: 10px 0 5px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Product Price */
+app-product-card .price {
+  color: #800080; /* professional purple */
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* ---------- Filters Section ---------- */
+.filters {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 60px; /* sticks under navbar */
+  z-index: 50;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(128,0,128,0.05); /* subtle purple shadow */
+}
+
+/* Dropdown & Buttons */
+.filters select,
+.filters button {
+  padding: 10px 16px;
+  border: 1px solid #cbb4ff; /* soft purple border */
+  border-radius: 25px;
+  background-color: #ffffff;
+  color: #4b0082; /* deep purple text */
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Focus Style */
+.filters select:focus,
+.filters button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(128,0,128,0.3); /* purple focus ring */
+}
+
+/* Hover Style */
+.filters select:hover {
+  background-color: #f0e5ff; /* very light purple hover */
+  border-color: #a174ff;
+}
+
+/* Primary Button */
+.filters button {
+  background: linear-gradient(135deg, #7b2ff7, #c77dff); /* purple gradient */
+  border: none;
+  color: white;
+}
+.filters button:hover {
+  background: linear-gradient(135deg, #9d4edd, #e0b3ff); /* lighter purple gradient */
+}

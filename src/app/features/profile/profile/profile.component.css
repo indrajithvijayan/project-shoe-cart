@@ -1,0 +1,71 @@
+/* ---------- Profile Wrapper ---------- */
+.profile-wrapper {
+  background-color: #f5f0ff; /* soft purple background */
+  color: #4b0082; /* deep purple text */
+  padding: 40px;
+  font-family: 'Poppins', sans-serif;
+  min-height: 90vh;
+}
+
+/* ---------- Headings ---------- */
+h1, h2 {
+  color: #7b2ff7; /* professional purple */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ---------- Info Section ---------- */
+.info-section {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.info-section p {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #7e5f95; /* deep purple for readability */
+}
+
+/* Info Section Buttons */
+.info-section button {
+  margin: 10px 5px;
+  padding: 10px 15px;
+  background: linear-gradient(135deg, #150d23, #c77dff); /* purple gradient button */
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(123, 47, 247, 0.2);
+}
+
+.info-section button:hover {
+  background: linear-gradient(135deg, #9d4edd, #e0b3ff); /* lighter purple on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(123, 47, 247, 0.3);
+}
+
+/* ---------- Orders Section ---------- */
+.orders-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Order Card */
+.order-card {
+  border: 1px solid #000000; /* light purple border */
+  padding: 15px;
+  border-radius: 12px;
+  background-color: #ffffff; /* white card for readability */
+  color: #4b0082;
+  box-shadow: 0 4px 12px rgba(128,0,128,0.08); /* subtle purple shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(27, 17, 43, 0.15); /* lift effect on hover */
+}

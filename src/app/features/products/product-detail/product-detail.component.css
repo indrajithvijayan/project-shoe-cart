@@ -1,0 +1,102 @@
+/* ===== Product Detail Container ===== */
+.product-detail {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  background: #f5f0ff; /* light purple background for elegance */
+  flex-wrap: wrap;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+/* ===== Product Image ===== */
+.product-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(128,0,128,0.15); /* purple tinted shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.product-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 35px rgba(128,0,128,0.25);
+}
+
+/* ===== Product Info ===== */
+.product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Product Title */
+.product-info h2 {
+  font-size: 28px;
+  color: #4b0082; /* deep purple */
+  margin: 0;
+}
+
+/* Price */
+.price {
+  font-size: 26px;
+  font-weight: bold;
+  color: #c8afc8; /* professional purple */
+}
+
+/* Sizes */
+.sizes span {
+  display: inline-block;
+  padding: 6px 12px;
+  margin-right: 8px;
+  background-color: #e0ccff; /* soft purple */
+  color: #cab3d9; 
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.sizes span:hover {
+  background-color: #d1b3ff;
+  transform: scale(1.1);
+}
+
+/* Add to Cart Button */
+button {
+  padding: 12px 25px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #7b2ff7, #f107a3); /* purple-pink gradient */
+  color: rgb(218, 209, 209);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #9d4edd, #c77dff);
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 768px) {
+  .product-detail {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .product-info {
+    width: 100%;
+  }
+
+  .price {
+    font-size: 22px;
+  }
+
+  button {
+    width: 100%;
+    text-align: center;
+  }
+}
